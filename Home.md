@@ -303,7 +303,7 @@ Note: `cor_plot_heat` and `cor_plot_detail` constructs links between meta-data a
 
 ```
 <div align=center>
-<img src="https://github.com/xielab2017/EasyMicroPlot_for_backup/blob/main/Tutorial%20plot/cor1.png
+<img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/cor1.png
 " width="80%" height="80%" />
 </div>
 
