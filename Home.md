@@ -1,4 +1,4 @@
-# A guide to perform a standard workflow for cilinic study with EasyMicroPlot package
+# A guide to perform a standard workflow for cilinical study with EasyMicroPlot package
 Note: EasyMicroPlot packages aims to provide an easy-to-use microbiome analysis tool on R platform that accomplishes the core tasks of metagenomic down-stream analysis, specially designed by screening popular microbial analysis and visualization metric in recent clinic studies. In present study, we collected 694 bio-samples from Guangdong Gut Microbiome Project, and performed a series of standard workflow to reveal the influence of diet on gut microbiota and proved EMP package powerful ability and excellent convenience to address problems in this filed.
 
 ## Step 1: Install R and EMP package. 
