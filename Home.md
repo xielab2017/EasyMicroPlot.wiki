@@ -79,6 +79,18 @@ Estimate indices|kl,ch,hartigan,ccc,scott,marriot,trcovw,tracew,friedman,rubin,c
 >data_regroup <- meta_regroup(data = meta, new_col_id = 'Group',col_str = c_str,
                              col_num = c_con,
                              keep_col = 'SampleID',regroup = F,clust_min = 2,clust_max = 9)
+*********************************************************************** 
+*** : The best number of clusters for Continuous variable data is  2 
+ 
+*** : The best number of clusters for Categorical variable data is  2 
+ 
+
+                   ***** Conclusion *****                            
+ 
+***:  According to the majority rule, the best number of clusters is  4 
+ 
+ 
+*********************************************************************** 
 >data_regroup$regroup_info$data_num_clust_plot
 ```
 <div align=center>
