@@ -311,6 +311,6 @@ Note: `cor_plot_heat` and `cor_plot_detail` constructs links between meta-data a
 cor2 <- cor_plot_detail(data = sp,meta_data =meta,file_name = 'cor1' ,cor_output = F,width = 5,height = 5)
 ```
 <div align=center>
-<img src="https://github.com/xielab2017/EasyMicroPlot_for_backup/blob/main/Tutorial%20plot/cor2.png
+<img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/cor2.png
 " width="80%" height="80%" />
 </div>
