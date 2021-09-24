@@ -36,7 +36,8 @@ Note:Deposit demo files into one folder and set here as the working directory fo
 
 ### 3.1.2 Generate a brief view about missing value
 ```
->data_summary <- meta_summary(raw_meta ,estimate_group = 'MetS',missing_plot = T,width = 10,height = 8)
+>data_summary <- meta_summary(raw_meta ,estimate_group = 'MetS',
+                              missing_plot = T,width = 10,height = 8)
 ```
 
 <div align=center>
@@ -97,7 +98,6 @@ Note:Each individual module of EasyMicroPlot is a standalone program, and users 
 ```
 >mapping <- data_regroup$regroup_data
 >core_data <- data_filter(dir = '.',min_relative = 0.001, min_ratio = 0.7, design = mapping, pattern = 'L')
-
 ```
 
 
@@ -111,7 +111,6 @@ Note:`alpha_plot` support Student's t test and One way Analysis of Variance toge
               design =new_mapping ,pattern = '_L7',method = 'ttest',
               output = F, html_out = F)	
 >alpha_re$plot$species$pic$Total
-
 ```
 <div align=center>
 <img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/alpha_lsd.png" width="50%" height="50%" /><img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/alpha_ttest.png" width="50%" height="50%" />
@@ -149,7 +148,6 @@ Cases_1 - Control_2   -0.008549720 0.8479         -0.09613106 0.07903162
 Cases_2 - Control_1   -0.018918208 0.6030         -0.09038168 0.05254526
 Cases_2 - Control_2   -0.014549799 0.6264         -0.07326333 0.04416373
 Control_1 - Control_2  0.004368410 0.8832         -0.05405251 0.06278933
-
 ```
 
 ### 4.4 Structure plot
@@ -182,7 +180,6 @@ Note:`cooc_plot` could filtering data and making co-occurrence plot which will b
 >cooc_result=cooc_plot(dir = '.',min_relative = 0.001,min_ratio = 0.7,
                       cooc_output = T,design = mapping,pattern = '_L7',cooc_r = 0.3,
                       vertex.size = 15,vertex.label.cex = 0.5,set_color_level = 'phylum')
-
 ```
 <div align=center>
 <img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/cooc.png" width="80%" height="80%" />
@@ -221,7 +218,6 @@ Note:`RFCV` provide Random forest model together with cross-validation to screen
 >sp$Group <- factor(sp$Group)
 >rf <- RFCV(sp, seed_start = 123, ntree = 1000,kfold = 5, rep = 10)
 >rf$RFCV_result_plot$curve_plot
-
 ```
 <div align=center>
 <img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/2_curve.png" width="80%" height="80%" />
@@ -263,7 +259,6 @@ Note: `tax_plot` is designed to perform comparison analysis using floating box p
 
 >taxa_re <- tax_plot(data = sp,tax_select = c('V647','V725','V718','V671'),method = 'ttest'
            , mytheme = newtheme_vertical)
-
 ```
 <div align=center>
 <img src="https://github.com/xielab2017/EasyMicroPlot_for_backup/blob/main/Tutorial%20plot/tax_test2.png
@@ -300,7 +295,6 @@ Note: `cor_plot_heat` and `cor_plot_detail` constructs links between meta-data a
 >sp <- core_sp$filter_data$species
 
 >cor1 <- cor_plot_heat(data = sp,meta_data =meta,file_name = 'cor1' ,cor_output = F,width = 5,height = 5)
-
 ```
 <div align=center>
 <img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/cor1.png
