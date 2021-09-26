@@ -109,7 +109,8 @@ Note:Each individual module of EasyMicroPlot is a standalone program, and users 
 >`min_ratio ` is a threshold, which means bacteria taxa will be excluded when its prevalence below this in every group.
 ```
 >mapping <- data_regroup$regroup_data
->core_data <- data_filter(dir = '.',min_relative = 0.001, min_ratio = 0.7, design = mapping, pattern = 'L')
+>core_data <- data_filter(dir = '.',min_relative = 0.001, min_ratio = 0.7, 
+                          design = mapping, pattern = 'L')
 ```
 
 
