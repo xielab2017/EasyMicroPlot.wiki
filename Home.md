@@ -152,15 +152,15 @@ Note:`beta_plot` not only provide three aspect of PCoA including bray(Default),m
 
 
 ```
->beta_result$plot$species$test$PC1_test
+>beta_result$plot$species$test$PC2_test
  
-                        difference pvalue signif.         LCL        UCL
-Cases_1 - Cases_2      0.006000079 0.9030         -0.09077035 0.10277051
-Cases_1 - Control_1   -0.012918130 0.7927         -0.10951130 0.08367504
-Cases_1 - Control_2   -0.008549720 0.8479         -0.09613106 0.07903162
-Cases_2 - Control_1   -0.018918208 0.6030         -0.09038168 0.05254526
-Cases_2 - Control_2   -0.014549799 0.6264         -0.07326333 0.04416373
-Control_1 - Control_2  0.004368410 0.8832         -0.05405251 0.06278933
+                        difference pvalue signif.          LCL        UCL
+Cases_1 - Cases_2      0.082836235 0.0216       *  0.012225252 0.15344722
+Cases_1 - Control_1    0.072479205 0.0439       *  0.001997563 0.14296085
+Cases_1 - Control_2    0.070359334 0.0310       *  0.006453397 0.13426527
+Cases_2 - Control_1   -0.010357030 0.6964         -0.062502152 0.04178809
+Cases_2 - Control_2   -0.012476901 0.5673         -0.055318711 0.03036491
+Control_1 - Control_2 -0.002119871 0.9222         -0.044748167 0.04050842
 ```
 
 ### 4.4 Structure plot
