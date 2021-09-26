@@ -283,7 +283,7 @@ Note: `tax_plot` is designed to perform comparison analysis using floating box p
 > `tax_plot` support interactive plot.
 
 ```
->taxa_re <- tax_plot(data = sp,tax_select = c('V725'),method = 'LSD'
+>taxa_re <- tax_plot(data = sp,tax_select = c('V725'),method = 'ttest'
            , mytheme = newtheme_vertical)
 >taxa_re$html$total
 ```
