@@ -275,7 +275,7 @@ Note: `tax_plot` is designed to perform comparison analysis using floating box p
            , mytheme = newtheme_vertical)
 ```
 <div align=center>
-<img src="https://github.com/xielab2017/EasyMicroPlot_for_backup/blob/main/Tutorial%20plot/tax_test2.png
+<img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/tax_test2.png
 " width="80%" height="80%" />
 </div>
 
@@ -289,7 +289,7 @@ taxa_re$html$total
 ```
 
 <div align=center>
-<img src="https://github.com/xielab2017/EasyMicroPlot_for_backup/blob/main/Tutorial%20plot/tax_test3.png
+<img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/tax_test3.png
 " width="50%" height="50%" />
 </div>
 
