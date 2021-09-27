@@ -224,6 +224,8 @@ Cases_1             18        53    0.6315789             0.3006536     0.346405
 Note:`RFCV` provide Random forest model together with cross-validation to screen potential key taxa.
 
 > `cut-off` for the optimal biomarkers is determined by consideration of lowest error rate plus standard deviation in accuracy matrix.
+
+> `RF_importance ` parameter allows users select the importance index including MeanDecreaseAccuracy and MeanDecreaseGini.
 ```
 >core_sp <- data_filter(dir = '.',min_relative = 0.001,min_ratio = 0.7,
                    design = mapping,adjust = F,pattern = 'L7')  
