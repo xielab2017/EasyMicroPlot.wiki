@@ -41,7 +41,7 @@ Note:Deposit demo files into one folder and set here as the working directory fo
 ```
 
 <div align=center>
-<img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/missing_plot.png" width="80%" height="80%" />
+<img src="https://i.loli.net/2021/10/20/Gp5fZmbxSXLvNVA.png" width="80%" height="80%" />
 </div>
 
 
@@ -52,9 +52,8 @@ Note:Deposit demo files into one folder and set here as the working directory fo
 >data_summary$summary_table
 ```
 
-
 <div align=center>
-<img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/tables.png" width="50%" height="50%" />
+<img src="https://i.loli.net/2021/10/20/4fdXn2NcDoEMSGV.jpg" width="50%" height="50%" />
 </div>
 
 ### 3.2 Regroup samples according to diet structure in meta data
@@ -94,7 +93,7 @@ Estimate indices|kl,ch,hartigan,ccc,scott,marriot,trcovw,tracew,friedman,rubin,c
 >data_regroup$regroup_info$data_num_clust_plot
 ```
 <div align=center>
-<img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/vote.png" width="50%" height="50%" />
+<img src="https://i.loli.net/2021/10/20/9mz1wE68shlPDZf.png" width="50%" height="50%" />
 </div>
 
 ## Step 4: Start Micro-data analysis.
@@ -126,7 +125,7 @@ Note:`alpha_plot` support Student's t test and One way Analysis of Variance toge
 >alpha_re$plot$species$pic$Total
 ```
 <div align=center>
-<img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/alpha_lsd.png" width="50%" height="50%" /><img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/alpha_ttest.png" width="50%" height="50%" />
+<img src="https://i.loli.net/2021/10/20/Un2HxbPezGmgqC9.jpg" width="50%" height="50%" /><img src="https://i.loli.net/2021/10/20/Y217yZlMSp35iNq.jpg" width="50%" height="50%" />
 </div>
 
 ```
@@ -134,7 +133,7 @@ Note:`alpha_plot` support Student's t test and One way Analysis of Variance toge
 ```
 > `alpha_plot` also provide interactive plot and users could set the `html_out` parameter as `TRUE`.
 <div align=center>
-<img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/alpha_html.png" width="80%" height="80%" />
+<img src="https://i.loli.net/2021/10/20/VgcO42PGE7knNeZ.jpg" width="80%" height="80%" />
 </div>
 
 ### 4.3 Beta diversity
@@ -147,7 +146,7 @@ Note:`beta_plot` not only provide three aspect of PCoA including bray(Default),m
 >beta_result$plot$species$pic$p12
 ```
 <div align=center>
-<img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/bray-12.png" width="80%" height="80%" />
+<img src="https://i.loli.net/2021/10/20/IrhWMjsUPCNuH1S.png" width="80%" height="80%" />
 </div>
 
 
@@ -183,7 +182,7 @@ Note: `structure_plot` is designed to filter data and making structure plot for 
 ```
 >`structure_plot` support grammar of `ggplot2`, and users could design this freely.
 <div align=center>
-<img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/str.png" width="80%" height="80%" />
+<img src="https://i.loli.net/2021/10/20/jf2WqETZrkMibR4.jpg" width="80%" height="80%" />
 </div>
 
 
@@ -195,7 +194,7 @@ Note:`cooc_plot` could filtering data and making co-occurrence plot which will b
                       vertex.size = 15,vertex.label.cex = 0.5,set_color_level = 'phylum')
 ```
 <div align=center>
-<img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/cooc.png" width="80%" height="80%" />
+<img src="https://i.loli.net/2021/10/20/4HJk9utK2EaDU3C.png" width="80%" height="80%" />
 </div>
 
 ```
@@ -204,7 +203,7 @@ Note:`cooc_plot` could filtering data and making co-occurrence plot which will b
 ```
 >Users could plot each group with specific parameter using `cooc_plot_each`.
 <div align=center>
-<img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/cooc_each.png" width="80%" height="80%" />
+<img src="https://i.loli.net/2021/10/20/RrFdvZLYXu87Ecn.jpg" width="80%" height="80%" />
 </div>
 
 
@@ -236,7 +235,7 @@ Note:`RFCV` provide Random forest model together with cross-validation to screen
 >rf$RFCV_result_plot$curve_plot
 ```
 <div align=center>
-<img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/2_curve.png" width="80%" height="80%" />
+<img src="https://i.loli.net/2021/10/20/GWDupIx68YcLknO.png" width="80%" height="80%" />
 </div>
 
 > `RFCV_roc` could test the prediction model using receiver operating characteristic curve.
@@ -246,7 +245,7 @@ Note:`RFCV` provide Random forest model together with cross-validation to screen
 >RFCV_roc(rf_4,rf_tax_select='intersect',rf_estimate_group = 'Cases_1')
 ```
 <div align=center>
-<img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/2_curve_roc.png" width="50%" height="50%" />
+<img src="https://i.loli.net/2021/10/20/cN2FwZxvGU4WjaY.jpg" width="50%" height="50%" />
 </div>
 
 ### 4.5 Bacteria taxa analysis
@@ -262,7 +261,7 @@ Note: `tax_plot` is designed to perform comparison analysis using floating box p
 >taxa_re$pic$total
 ```
 <div align=center>
-<img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/tax_ttest.png" width="50%" height="50%" />
+<img src="https://i.loli.net/2021/10/20/I2yjeghtWzlQxA3.png" width="50%" height="50%" />
 </div>
 
 
@@ -277,7 +276,7 @@ Note: `tax_plot` is designed to perform comparison analysis using floating box p
            , mytheme = newtheme_vertical)
 ```
 <div align=center>
-<img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/tax_test2.png
+<img src="https://i.loli.net/2021/10/20/luBGhbtXwksjPSV.jpg
 " width="80%" height="80%" />
 </div>
 
@@ -291,7 +290,7 @@ Note: `tax_plot` is designed to perform comparison analysis using floating box p
 ```
 
 <div align=center>
-<img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/tax_test3.png
+<img src="https://i.loli.net/2021/10/20/whxKSpdPIAitsTV.jpg
 " width="50%" height="50%" />
 </div>
 
@@ -313,7 +312,7 @@ Note: `cor_plot_heat` and `cor_plot_detail` constructs links between meta-data a
 >cor1 <- cor_plot_heat(data = sp,meta_data =meta,file_name = 'cor1' ,cor_output = F,width = 5,height = 5)
 ```
 <div align=center>
-<img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/cor1.png
+<img src="https://i.loli.net/2021/10/20/gm3PaCY2p9BHGj5.png
 " width="80%" height="80%" />
 </div>
 
@@ -321,6 +320,6 @@ Note: `cor_plot_heat` and `cor_plot_detail` constructs links between meta-data a
 cor2 <- cor_plot_detail(data = sp,meta_data =meta,file_name = 'cor1' ,cor_output = F,width = 5,height = 5)
 ```
 <div align=center>
-<img src="https://github.com/xielab2017/EasyMicroPlot/blob/main/Tutorial%20plot/cor2.png
+<img src="https://i.loli.net/2021/10/20/RgdSvzNq3BEoOMh.png
 " width="80%" height="80%" />
 </div>
