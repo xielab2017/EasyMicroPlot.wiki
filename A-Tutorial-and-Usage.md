@@ -127,8 +127,8 @@ re <- EMP_META(data = meta_data,estimate_group = 'MetS',missing_plot = F,new_col
 
 ## Identify the categorical and continuous variable
  col_str <- 'MetS'
- col_num=colnames(meta_data)[!colnames(meta_data) 
- col_num
+ col_num <- colnames(meta_data)[!colnames(meta_data)%in%c('SampleID','MetS','Diarrhea','Astriction','Antibiotics','Synbiotics')]
+
 
 ## For regroup of meta data
  re <- meta_regroup(data = meta_data,new_col_id = 'Group',col_str = col_str,
