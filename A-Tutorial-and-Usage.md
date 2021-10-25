@@ -59,8 +59,7 @@
 
 ## Identify the categorical and continuous variable
  col_str <- 'MetS'
- col_num=colnames(meta_data)[!colnames(meta_data) 
- col_num
+ col_num <- colnames(meta_data)[!colnames(meta_data)%in%c('SampleID','MetS','Diarrhea','Astriction','Antibiotics','Synbiotics')]
 
 
 ## For regroup of meta data
