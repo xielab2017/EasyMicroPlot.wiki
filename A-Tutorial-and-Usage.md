@@ -183,10 +183,43 @@ re <- EMP_META(data = meta_data,estimate_group = 'MetS',missing_plot = F,new_col
 ## For regroup of meta data
  re <- meta_regroup(data = meta_data,new_col_id = 'Group',col_str = col_str,
                    col_num = col_num,keep_col = 'SampleID',regroup = T,clust_min = 2,clust_max = 9)
+```
 
+```
+*********************************************************************** 
+*** : The best number of clusters for Continuous variable data is  2 
+ 
+*** : The best number of clusters for Categorical variable data is  2 
+ 
+
+                   ***** Conclusion *****                            
+ 
+***:  According to the majority rule, the best number of clusters is  4 
+ 
+ 
+*********************************************************************** 
+```
+
+
+```
 ## Show cluster details
  re$regroup_info
+```
+```
+$data_num_clust_best
+[1] "2"
 
+$data_str_clust_best
+[1] 2
+
+$data_clust_best
+[1] 4
+
+$data_num_clust_plot
+```
+
+
+```
 ## Show regroup result 
  new_group <- re$regroup_data
 ```
