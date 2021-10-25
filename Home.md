@@ -1,6 +1,5 @@
-Wiki for the matrixTests package.
+Wiki for the EMP package.
 
-Installation Instructions
-Design Decisions
-Speed Benchmarks
-Adjustments and Fixes in Base R
+[A Tutorial and Usage](https://github.com/xielab2017/EasyMicroPlot/wiki/A-Tutorial-and-Usage)
+
+[Workflow example](https://github.com/xielab2017/EasyMicroPlot/wiki/Workflow-Examples-:-A-standard-analysis-and-visualization-pipeline-for-GGMP)
