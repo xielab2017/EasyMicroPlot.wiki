@@ -102,16 +102,66 @@ re <- EMP_META(data = meta_data,estimate_group = 'MetS',missing_plot = F,new_col
 ## Load data
  library(EasyMicroPlot)
  data(EMP)
-
+```
+```
 ## For summary of meta data
  meta <- meta_summary(EMP$meta,estimate_group = 'MetS',keep_col = 'SampleID')
+```
 
+<div align=center>
+<img src="https://i.loli.net/2021/10/20/Gp5fZmbxSXLvNVA.png" width="50%" height="50%" />
+</div>
+
+
+
+```
 ## For table
  meta$summary_table
+```
+<div align=center>
+<img src="https://i.loli.net/2021/10/20/4fdXn2NcDoEMSGV.jpg" width="50%" height="50%" />
+</div>
 
+```
 ## For detailed summary of meta data
  meta$summary_info
 ```
+
+```
+   Aginomoto        Animal_oil        Plant_oil         Salt           Sauce       
+ Min.   :  0.00   Min.   :   0.00   Min.   :   0   Min.   :  0.0   Min.   :  0.00  
+ 1st Qu.:  0.00   1st Qu.:   0.00   1st Qu.: 680   1st Qu.: 67.0   1st Qu.:  0.00  
+ Median :  0.00   Median :   0.00   Median :1000   Median :100.0   Median :  0.00  
+ Mean   : 18.89   Mean   :  24.92   Mean   :1209   Mean   :115.2   Mean   : 25.42  
+ 3rd Qu.: 25.00   3rd Qu.:   0.00   3rd Qu.:1500   3rd Qu.:133.0   3rd Qu.: 25.00  
+ Max.   :200.00   Max.   :1250.00   Max.   :5333   Max.   :400.0   Max.   :500.00  
+ NA's   :17       NA's   :14        NA's   :23     NA's   :28      NA's   :11      
+   Soy_sauce          Sugar        Fruit_juice         Fruits           Grains      
+ Min.   :   0.0   Min.   :  0.0   Min.   :     0   Min.   :     0   Min.   :     0  
+ 1st Qu.:  83.0   1st Qu.:  0.0   1st Qu.:     0   1st Qu.: 27124   1st Qu.: 51025  
+ Median : 150.0   Median : 10.5   Median :     0   Median : 54750   Median : 73000  
+ Mean   : 217.5   Mean   : 40.8   Mean   :  7030   Mean   : 70810   Mean   : 83152  
+ 3rd Qu.: 250.0   3rd Qu.: 50.0   3rd Qu.:  4350   3rd Qu.: 91250   3rd Qu.:109226  
+ Max.   :6667.0   Max.   :750.0   Max.   :182500   Max.   :547500   Max.   :376500  
+ NA's   :21       NA's   :20                                                        
+    Red_wine        Rice_wine         H_alcohol       L_alcohol         Livestock     
+ Min.   :     0   Min.   :    0.0   Min.   :    0   Min.   :    0.0   Min.   :     0  
+ 1st Qu.:     0   1st Qu.:    0.0   1st Qu.:    0   1st Qu.:    0.0   1st Qu.: 10950  
+ Median :     0   Median :    0.0   Median :    0   Median :    0.0   Median : 23860  
+ Mean   :  2319   Mean   :  288.3   Mean   : 1105   Mean   :  221.9   Mean   : 33627  
+ 3rd Qu.:   900   3rd Qu.:    0.0   3rd Qu.:    0   3rd Qu.:    0.0   3rd Qu.: 42675  
+ Max.   :234000   Max.   :54750.0   Max.   :54750   Max.   :18250.0   Max.   :182500  
+                                                                                      
+   Vegetables          MetS     Diarrhea   Astriction Antibiotics Synbiotics
+ Min.   :     0   Cases  :154   n   :573   n   :561   n   :560    n   :531  
+ 1st Qu.: 73000   Control:464   y   : 41   y   : 53   y   : 52    y   : 80  
+ Median :109500                 NA's:  4   NA's:  4   NA's:  6    NA's:  7  
+ Mean   :127451                                                             
+ 3rd Qu.:182500                                                             
+ Max.   :821250   
+```
+
+
 
 #### meta_regroup
 ```
