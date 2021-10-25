@@ -1,4 +1,4 @@
-# A guide to perform a standard workflow for cilinical study with EasyMicroPlot package
+# Example
 Note: EasyMicroPlot packages aims to provide an easy-to-use microbiome analysis tool on R platform that accomplishes the core tasks of metagenomic down-stream analysis, specially designed by screening popular microbial analysis and visualization metric in recent clinic studies. In present study, we collected 694 bio-samples from Guangdong Gut Microbiome Project, and performed a series of standard workflow to reveal the influence of diet on gut microbiota and proved EMP package powerful ability and excellent convenience to address problems in this filed.
 
 ## Step 1: Install R and EMP package. 
@@ -9,7 +9,7 @@ Note:Users need to install R and R studio platform first.
 
 	if(! require("devtools")) install.packages("devtools")
 	library(devtools)
-	install_github("xielab2017/EasyMicroPlot",subdir='Version_0.4.9')
+	install_github("xielab2017/EasyMicroPlot",subdir='Version_0.5.0')
 
 ## Step 2: Prepare demo data including Meta data and Microbial relative abundance.
 Users could download data in Demo folder at this address `Tutorial data`containing 7 files.
