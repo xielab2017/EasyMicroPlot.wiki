@@ -12,7 +12,7 @@ Note:Users need to install R and R studio platform first.
 	install_github("xielab2017/EasyMicroPlot",subdir='Version_0.5.0')
 
 ## Step 2: Prepare demo data including Meta data and Microbial relative abundance.
-Users could download data in Demo folder at this address `Tutorial data`containing 7 files.
+Users could download data in Demo folder at this address `Tutorial data/Example_data.tar.gz`containing 7 files.
 
 Files name|Numbers|Info
 ---|---|---|
