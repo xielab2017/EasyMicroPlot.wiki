@@ -56,7 +56,31 @@ re <- EMP_META(data = meta_data,estimate_group = 'MetS',missing_plot = F,new_col
 ## Users could activate easy mode without load data.
  EMP_MICRO()
 ```
+```
 
+.Result/
+├── RFCV_result
+│   ├── Imprortance
+│   ├── model
+│   └── taxonomy
+├── alpha_result
+│   ├── Post-Hoc
+│   ├── data
+│   ├── html
+│   └── pic
+├── beta_result
+│   ├── bray_0.001_0.7
+│   └── jaccard_0.001_0.7
+├── cooc_result
+│   └── pic
+├── core_data
+│   ├── species_0.001_70%.txt
+│   └── species_0.001_70%_info.txt
+└── structure_result
+    ├── pic
+    ├── taxonomy
+    └── top_abundance
+```
 
 #### EMP_COR
 ```
