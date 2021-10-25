@@ -96,7 +96,7 @@ re <- EMP_META(data = meta_data,estimate_group = 'MetS',missing_plot = F,new_col
 ```
 
 
-### 3. Step by step to run
+### 3. Each function in this workflow
 
 #### meta_summary
 ```
