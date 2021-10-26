@@ -7,7 +7,7 @@
 
 ### 1. INSTALLATION 
 
-	if(! require("devtools")) install.packages("devtools")
+	if(!require("devtools")) install.packages("devtools")
 	library(devtools)
 	install_github("xielab2017/EasyMicroPlot",subdir='Version_0.5.0')
 
@@ -21,8 +21,8 @@
  
  EMP_MICRO(EMP$micro,EMP$mapping)
 
-## When mapping and microbial relative abundance filies have already been deposited in working directory,
-## users could activate easy mode to perform a complete workflow with default parameters and generate results in workspace.
+## The mapping and microbial relative abundance files have already been deposited in the working directory.
+## Users only have to activate easy mode to perform a complete workflow with default parameters and generate results in the working-space.
 ## Demo data at this repository: Tutorial data/Easy_mode_data.7z
  
  EMP_MICRO()
@@ -61,7 +61,7 @@
  meta_data <- meta_data[meta_data$Diarrhea=='n'&meta_data$Astriction=='n'&meta_data$Antibiotics=='n'&meta_data$Synbiotics=='n',]
 
 
-## Identify the categorical and continuous variable
+## Identify the categorical and continuous variables
  col_str <- 'MetS'
  col_num <- colnames(meta_data)[!colnames(meta_data)%in%c('SampleID','MetS','Diarrhea','Astriction','Antibiotics','Synbiotics')]
 
@@ -70,7 +70,7 @@
 re <- EMP_META(data = meta_data,estimate_group = 'MetS',missing_plot = F,new_col_id = 'Group',col_str = col_str,
                    col_num = col_num,keep_col = 'SampleID',regroup = T,clust_min = 2,clust_max = 9)
 
-## For table
+## For table generation
  re$summary$summary_table
 
 ## For detailed summary of meta data
@@ -79,7 +79,7 @@ re <- EMP_META(data = meta_data,estimate_group = 'MetS',missing_plot = F,new_col
 ## Show cluster details
  re$regroup$regroup_info
 
-## Show regroup result 
+## Show regroup results 
  new_group <- re$regroup$regroup_data                
 ```
 
@@ -127,7 +127,7 @@ re <- EMP_META(data = meta_data,estimate_group = 'MetS',missing_plot = F,new_col
 </div>
 
 ```
-## For detailed summary of meta data
+## For a detailed summary of meta data
  meta$summary_info
 ```
 
@@ -179,7 +179,7 @@ re <- EMP_META(data = meta_data,estimate_group = 'MetS',missing_plot = F,new_col
  meta_data <- meta_data[meta_data$Diarrhea=='n'&meta_data$Astriction=='n'&meta_data$Antibiotics=='n'&meta_data$Synbiotics=='n',]
 
 
-## Identify the categorical and continuous variable
+## Identify the categorical and continuous variables
  col_str <- 'MetS'
  col_num <- colnames(meta_data)[!colnames(meta_data)%in%c('SampleID','MetS','Diarrhea','Astriction','Antibiotics','Synbiotics')]
 
@@ -245,7 +245,7 @@ $data_num_clust_plot
  library(EasyMicroPlot)
  data(EMP)
 
-## For Student -Test in comparation
+## For Student-Test in comparation
  alpha_re <- alpha_plot(data = EMP$micro,design = EMP$mapping,min_relative = 0.001,min_ratio = 0.7,
            method = 'ttest') 
 ## For one-way ANOVA and Post Hoc test
@@ -308,7 +308,7 @@ data(EMP)
  cooc_re$cooc_profile$species
 
 
-## When some globe parameters do not works well for specific plot, 
+## If some globe parameters do not works well for specific plot, 
 ## ** cooc_plot_each ** is prepared for this.
  cooc_plot_each(result$plot$Control$species,cooc_output=T,vertex.size = 8,
  	   vertex.label.cex =2 ,edge.width =2 )
@@ -336,7 +336,7 @@ data(EMP)
  structure_re$pic$genus$barplot$CT
 
 
-## Show Top abundance taxonomy
+## Show top abundance taxonomy
  structure_re$result$filter_data$species
  structure_re$result$filter_data$species_ID 
 
@@ -369,7 +369,7 @@ data(EMP)
 
 
 ## Taxonomy boxplot
-## For Student -Test in comparation
+## For Student-Test in comparation
  tax_re <- tax_plot(data = sp,tax_select = c('V14','V15','V16'),method = 'ttest')
 ## For one-way ANOVA and Post Hoc test
  tax_re <- tax_plot(data = sp,tax_select = c('V14','V15','V16'),method = 'SNK')
@@ -452,7 +452,7 @@ data(EMP)
 ## Prepare training data              
  sp <- core_data$filter_data$species
 
-## Modify the group into two cases when multiple group exists. 
+## Modify the group into two cases when multiple groups exist. 
  sp <- RFCV_data_binary(sp,rf_estimate_group = 'CT',id_not = 'Cases')
 
 ## Generate rfcv
