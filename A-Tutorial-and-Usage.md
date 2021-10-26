@@ -17,10 +17,13 @@
 #### EMP_MICRO
 ```
 ## Analysis and result generate in the output folder
+ 
  EMP_MICRO(EMP$micro,EMP$mapping)
 
-## When mapping and microbial relative abundance  filies have already been deposited in working directory         
-## Users could activate easy mode without load data.
+## When mapping and microbial relative abundance filies have already been deposited in working directory,
+## users could activate easy mode to perform a complete workflow with default parameters and generate results in workspace.
+## Demo data at this repository: Tutorial data/Easy_mode_data.7z
+ 
  EMP_MICRO()
 ```
 ```
