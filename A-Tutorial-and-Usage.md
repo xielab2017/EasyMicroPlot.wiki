@@ -310,6 +310,11 @@ data(EMP)
  	   vertex.label.cex =2 ,edge.width =2 )
 ```
 
+<div align=center>
+<img src="https://i.loli.net/2021/10/26/8aQbELjylJOR9UB.png" width="50%" height="50%" />
+</div>
+
+
 
 #### structure_plot
 ```
@@ -339,6 +344,14 @@ data(EMP)
                                min_relative = 0.001,min_ratio = 0.7,mytheme =newtheme_slope)
  structure_re$pic$family$barplot$Total         
 ```
+
+<div align=center>
+<img src="https://i.loli.net/2021/10/26/IczlvLRqJGr4hkZ.png" width="50%" height="50%" />
+</div>
+
+
+
+
 #### tax_plot
 ```
 ## Load data
@@ -368,6 +381,13 @@ data(EMP)
  newtheme_slope=theme(axis.text.x =element_text(angle = 45, hjust = 1,size = 10))
  tax_re <- tax_plot(data = sp,tax_select = c('V14','V15','V16'),method = 'ttest',mytheme = newtheme_slope)
 ```
+
+<div align=center>
+<img src="https://i.loli.net/2021/10/26/RS2bnpZcPlN8t7i.png" width="30%" height="30%" /><img src="https://i.loli.net/2021/10/26/DdjPNewxMaKfITs.png" width="30%" height="30%" />
+</div>
+
+
+
 #### RFCV
 ```
 ## Load data
@@ -390,6 +410,12 @@ data(EMP)
  RFCV_result$RFCV_result_plot$intersect_num
  RFCV_result$RFCV_result_plot$union_num
 ```
+
+<div align=center>
+<img src="https://i.loli.net/2021/10/26/yah7DSiOndNpBob.png" width="80%" height="50%" />
+</div>
+
+
 
 
 #### RFCV_data_binary
@@ -439,6 +465,12 @@ RFCV_roc(RFCV_result,rf_tax_select = c("V143", "V83" , "V101", "V121"),rf_estima
 RFCV_roc(RFCV_result,rf_tax_select = 'union',rf_estimate_group = 'Cases')
 RFCV_roc(RFCV_result,rf_tax_select = 'intersect',rf_estimate_group = 'Cases')
 ```
+
+
+<div align=center>
+<img src="https://i.loli.net/2021/10/26/xKTz5UnpBXfhbFt.png" width="50%" height="50%" />
+</div>
+
 #### EMP_COR
 ```
 ## Load data
@@ -454,5 +486,9 @@ RFCV_roc(RFCV_result,rf_tax_select = 'intersect',rf_estimate_group = 'Cases')
 
 ## Analysis and plot
 ## When ** cor_output = T **, cooc picture is generated in working directory.
- cor_re <- EMP_COR(data = sp,meta=EMP$iron,cor_output = T,method = 'spearman')
+ cor_re <- EMP_COR(data = sp,meta=EMP$iron,cor_output = T,method = 'spearman',aes_value = 1)
+ cor_re <- EMP_COR(data = sp,meta=EMP$iron,cor_output = T,method = 'spearman',aes_value = 2)
 ```
+<div align=center>
+<img src="https://i.loli.net/2021/10/26/O3UXAWHkM2qhnFx.png" width="50%" height="50%" /><img src="https://i.loli.net/2021/10/26/nQFlDKe8wma5qXA.png" width="50%" height="50%" />
+</div>
