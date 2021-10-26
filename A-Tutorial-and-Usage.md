@@ -261,6 +261,14 @@ $data_num_clust_plot
  alpha_re$plot$species$html$Total
 ```
 
+<div align=center>
+<img src="https://i.loli.net/2021/10/26/VQ5zS819rDgEGZm.png" width="30%" height="30%" /><img src="https://i.loli.net/2021/10/26/921EwpT5CMm6yFq.png" width="30%" height="30%" />
+</div>
+
+
+
+
+
 #### beta_plot
 ```
 ## Load data
@@ -276,6 +284,13 @@ data(EMP)
 ## Interactive visualization
  beta_re$plot$species$html$p12
 ```
+
+<div align=center>
+<img src="https://i.loli.net/2021/10/26/RUqlK6ZMNTQH3oC.png" width="30%" height="30%" /><img src="https://i.loli.net/2021/10/26/iO3PVn6w1oqvcRK.png" width="30%" height="30%" /><img src="https://i.loli.net/2021/10/26/fwnZpavxYKQVL4I.png" width="30%" height="30%" />
+</div>
+
+
+
 
 #### cooc_plot
 ```
