@@ -13,11 +13,11 @@
 
 
 
-### 2. Easy to run (Recomened)
+### 2. Easy to run (Recommended)
 
 #### EMP_MICRO
 ```
-## Analysis and result generate in the output folder
+## Analysis and results are generated in the output folder
  
  EMP_MICRO(EMP$micro,EMP$mapping)
 
