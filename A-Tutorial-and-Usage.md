@@ -2,7 +2,7 @@
 
 
 <div align=center>
-<img src="https://i.loli.net/2021/10/26/h6GvWPyarKjEsog.png" width="50%" height="50%" />
+<img src="https://i.loli.net/2021/10/27/jzDK9rne2NoTpat.png" width="100%" height="100%" />
 </div>
 
 ### 1. INSTALLATION 
