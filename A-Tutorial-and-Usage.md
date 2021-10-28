@@ -1,9 +1,7 @@
 # A Guide For EasyMicroPlot Package
 
 
-<div align=center>
-<img src="https://i.loli.net/2021/10/27/jzDK9rne2NoTpat.png" width="100%" height="100%" />
-</div>
+
 
 ### 1. INSTALLATION 
 
