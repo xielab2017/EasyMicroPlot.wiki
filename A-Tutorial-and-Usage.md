@@ -1,6 +1,5 @@
 # A Guide For EasyMicroPlot Package
-
-
+<a href="https://github.com/xielab2017/EasyMicroPlot/wiki"><img src="https://i.loli.net/2021/10/20/u5UfFXvxNyQhWeg.png" width=150 align="right" ></a>
 
 
 ### 1. INSTALLATION 
