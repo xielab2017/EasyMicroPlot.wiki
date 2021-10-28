@@ -263,7 +263,7 @@ $data_num_clust_plot
 ```
 
 <div align=center>
-<img src="https://i.loli.net/2021/10/26/VQ5zS819rDgEGZm.png" width="30%" height="30%" /><img src="https://i.loli.net/2021/10/26/921EwpT5CMm6yFq.png" width="30%" height="30%" />
+<img src="https://i.loli.net/2021/10/26/VQ5zS819rDgEGZm.png" width="40%" height="40%" /><img src="https://i.loli.net/2021/10/26/921EwpT5CMm6yFq.png" width="40%" height="40%" />
 </div>
 
 
@@ -347,7 +347,7 @@ data(EMP)
 ```
 
 <div align=center>
-<img src="https://i.loli.net/2021/10/26/IczlvLRqJGr4hkZ.png" width="50%" height="50%" />
+<img src="https://i.loli.net/2021/10/26/IczlvLRqJGr4hkZ.png" width="60%" height="60%" />
 </div>
 
 
@@ -384,7 +384,7 @@ data(EMP)
 ```
 
 <div align=center>
-<img src="https://i.loli.net/2021/10/26/RS2bnpZcPlN8t7i.png" width="30%" height="30%" /><img src="https://i.loli.net/2021/10/26/DdjPNewxMaKfITs.png" width="30%" height="30%" />
+<img src="https://i.loli.net/2021/10/26/RS2bnpZcPlN8t7i.png" width="40%" height="40%" /><img src="https://i.loli.net/2021/10/26/DdjPNewxMaKfITs.png" width="40%" height="40%" />
 </div>
 
 
