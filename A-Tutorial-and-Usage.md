@@ -3,11 +3,13 @@
 
 
 ### 1. INSTALLATION 
-
-	if(!require("devtools")) install.packages("devtools")
-	library(devtools)
-	install_github("xielab2017/EasyMicroPlot",subdir='Version_0.5.0')
-
+```
+if(!require("devtools")) install.packages("devtools")
+library(devtools)
+install_github("xielab2017/EasyMicroPlot",subdir='Version_0.5.0')
+# When something is wrong, please try this below
+install_github("xielab2017/EasyMicroPlot",subdir='Version_0.5.0',upgrade = 'never')
+```
 
 
 ### 2. Easy to run (Recommended)
